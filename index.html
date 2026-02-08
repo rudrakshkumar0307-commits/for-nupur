@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Nupur ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #fff1f6);
+  color: #5a2a3a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+  position: relative;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+button {
+  background: #ff6fa5;
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px 5px 0;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #ff4f93;
+}
+
+.hidden { display: none; }
+
+.no-btn {
+  background: #ccc;
+  color: #333;
+  position: absolute;
+}
+
+.music-btn {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  background: #ff6fa5;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  color: white;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.heart {
+  position: fixed;
+  font-size: 24px;
+  animation: floatUp 3s ease forwards;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-150px); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="peggy.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- STEP 1 -->
+<div class="card" id="step1">
+<h1>Hey Nupur ❤️</h1>
+<p><b>Nupur:</b><br>
+the most hottest pretty and best wifey in this world 😌🔥</p>
+<button onclick="nextStep(1)">Continue 😏</button>
+</div>
+
+<!-- STEP 2 -->
+<div class="card hidden" id="step2">
+<h1>Task #1 😄</h1>
+<p>Smile right now.<br>If you didn’t, go back and do it properly.</p>
+<button onclick="nextStep(2)">Done 😁</button>
+</div>
+
+<!-- STEP 3 -->
+<div class="card hidden" id="step3">
+<h1>Task #2 👀</h1>
+<p>Put your hand on your heart.<br>
+Okay good.<br>
+Because it’s officially mine now 🤍</p>
+<button onclick="nextStep(3)">I accept 🥺</button>
+</div>
+
+<!-- STEP 4 -->
+<div class="card hidden" id="step4">
+<h1>Task #3 🤭</h1>
+<p>If I steal your attention all the time,<br>
+you won’t complain, right?</p>
+<button onclick="nextStep(4)">Never 🤍</button>
+</div>
+
+<!-- STEP 5 -->
+<div class="card hidden" id="step5">
+<h1>Be honest 😌</h1>
+<p>Even when I’m annoying,<br>
+dramatic, or silent…<br>
+you still love me?</p>
+<button onclick="nextStep(5)">Unfortunately yes 💕</button>
+</div>
+
+<!-- QUESTION -->
+<div class="card hidden" id="final">
+<h1>Important question 💍</h1>
+<h2>Will you be mine forever? ❤️</h2>
+<button onclick="yesForever()">Yes 💖</button>
+<button class="no-btn" id="noBtn">No 🙃</button>
+</div>
+
+<!-- MESSAGE -->
+<div class="card hidden" id="message">
+<h1>For You ❤️</h1>
+<p style="text-align:left; white-space:pre-line;">
+Meri pyaari bhonduuu dekh yeh maine tere liye banaya haii...
+cutu logon ke liye cute cheezen..
+
+aur ik abhi yeh valentine week chl rha hai log apne partners ko bht wish kr rhe hai gifts de rhe hai
+par main abhi kuch physically de nhi paaya toh yeh de rha hunn..
+
+aur humare liye yeh week normal week ki tarah hi hai
+coz main humesha tereko utna hi pyaar karunga jitna krta hunn
+woh bhi bht zyada..
+
+aisa nhi ki yeh 7 dino ke liye badal jaungaa..
+
+aur tu humesha meri pyaari wifey hi rahegii
+aur hotie toh tu hai hii....
+
+bas btana hai ki u make my life so special so so so much...
+
+ek real soulmate hota hai na
+woh hai tu mere liyee...
+
+terese bht bht bht bht bht bht bht pyaar krta hunnn
+itna ki tujhe bta bhi sktaaa...
+
+emoji use nhi kr paa rha uske liye sry
+but bhtt pyaar se boll rhaaa.....
+
+i want u for foreever my kuchuuuu cutuu....
+
+kitni pyaari hai tu tujhe kya ptaaa....
+
+bas mereko humesha had se zyada pyaar krte rehna
+kabhi bore mtt hona meresee...
+
+chahe kitna bhi duur hun
+ek din terepass aaunga hi
+aur puri zindagi spend karungaaa....
+
+I LOVE U INFINITEEE....
+mwaaaahhhhh
+</p>
+
+<button onclick="finalKiss()">One last thing 💋</button>
+</div>
+
+<!-- KISS -->
+<div class="card hidden" id="kiss">
+<h1>💋 MWAHHHH 💋</h1>
+<p>This kiss is sealed for forever.<br>
+Now come here 🤍</p>
+</div>
+
+<script>
+function nextStep(step){
+  document.getElementById("step"+step).classList.add("hidden");
+  if(step < 5){
+    document.getElementById("step"+(step+1)).classList.remove("hidden");
+  } else {
+    document.getElementById("final").classList.remove("hidden");
+    activateNo();
+  }
+}
+
+function yesForever(){
+  document.getElementById("final").classList.add("hidden");
+  document.getElementById("message").classList.remove("hidden");
+}
+
+function activateNo(){
+  const noBtn = document.getElementById("noBtn");
+  noBtn.onmouseover = () => {
+    noBtn.style.left = Math.random()*250+"px";
+    noBtn.style.top = Math.random()*200+"px";
+  };
+}
+
+function toggleMusic(){
+  const m = document.getElementById("bgMusic");
+  m.paused ? m.play() : m.pause();
+}
+
+function finalKiss(){
+  document.getElementById("message").classList.add("hidden");
+  document.getElementById("kiss").classList.remove("hidden");
+
+  for(let i=0;i<15;i++){
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerText="💖";
+    h.style.left=Math.random()*100+"vw";
+    h.style.bottom="20px";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),3000);
+  }
+}
+</script>
+
+</body>
+</html>
